@@ -1,0 +1,181 @@
+{
+  "breakpoints": {
+    "mobile": {
+      "label": "Mobile",
+      "min": 320,
+      "max": 480,
+      "description": "Small phones, portrait mode",
+      "devices": ["iPhone SE", "iPhone 12 mini", "Galaxy S21"],
+      "testCases": [
+        "Single column layout",
+        "Touch targets 44x44px",
+        "No horizontal scrolling",
+        "Font size >= 16px",
+        "Readable line height"
+      ]
+    },
+    "tablet": {
+      "label": "Tablet",
+      "min": 481,
+      "max": 768,
+      "description": "Tablets and large phones, landscape mode",
+      "devices": ["iPad mini", "iPad", "Galaxy Tab S6"],
+      "testCases": [
+        "Two-column layout",
+        "Proper spacing and padding",
+        "Images scale correctly",
+        "Navigation adapted",
+        "Form fields properly sized"
+      ]
+    },
+    "desktop": {
+      "label": "Desktop",
+      "min": 769,
+      "max": 1024,
+      "description": "Desktop computers and large tablets",
+      "devices": ["MacBook Air", "Windows Laptop", "iPad Pro"],
+      "testCases": [
+        "Multi-column layout",
+        "Full navigation visible",
+        "Hover states work",
+        "Content balanced",
+        "Whitespace appropriate"
+      ]
+    },
+    "large": {
+      "label": "Large Display",
+      "min": 1025,
+      "max": 1440,
+      "description": "Large desktop monitors and 4K displays",
+      "devices": ["27 inch Monitor", "32 inch Monitor", "4K TV"],
+      "testCases": [
+        "Max-width constraints applied",
+        "Content doesn't stretch excessively",
+        "Readability maintained",
+        "Proper scaling and spacing",
+        "Images high quality"
+      ]
+    },
+    "extraLarge": {
+      "label": "Extra Large Display",
+      "min": 1441,
+      "max": null,
+      "description": "Ultra-wide and very large displays",
+      "devices": ["Ultrawide Monitor", "Cinema Display"],
+      "testCases": [
+        "Max-width prevents excessive stretching",
+        "Whitespace distribution balanced",
+        "Multi-column layouts stable",
+        "Navigation functional",
+        "No performance issues"
+      ]
+    }
+  },
+  "devices": {
+    "mobile": [
+      {
+        "name": "iPhone SE",
+        "width": 375,
+        "height": 667,
+        "dpr": 2
+      },
+      {
+        "name": "iPhone 14",
+        "width": 390,
+        "height": 844,
+        "dpr": 3
+      },
+      {
+        "name": "iPhone 14 Pro Max",
+        "width": 430,
+        "height": 932,
+        "dpr": 3
+      },
+      {
+        "name": "Google Pixel 6",
+        "width": 412,
+        "height": 915,
+        "dpr": 2.75
+      },
+      {
+        "name": "Samsung Galaxy S22",
+        "width": 360,
+        "height": 800,
+        "dpr": 2
+      }
+    ],
+    "tablet": [
+      {
+        "name": "iPad mini",
+        "width": 768,
+        "height": 1024,
+        "dpr": 2
+      },
+      {
+        "name": "iPad Air",
+        "width": 820,
+        "height": 1180,
+        "dpr": 2
+      },
+      {
+        "name": "iPad Pro 11",
+        "width": 834,
+        "height": 1194,
+        "dpr": 2
+      },
+      {
+        "name": "Samsung Galaxy Tab S6",
+        "width": 800,
+        "height": 1280,
+        "dpr": 1.5
+      }
+    ],
+    "desktop": [
+      {
+        "name": "MacBook Air 13",
+        "width": 1440,
+        "height": 900,
+        "dpr": 2
+      },
+      {
+        "name": "MacBook Pro 14",
+        "width": 1728,
+        "height": 1117,
+        "dpr": 2
+      },
+      {
+        "name": "Desktop 1080p",
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1
+      },
+      {
+        "name": "Desktop 1440p",
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1
+      }
+    ]
+  },
+  "browsers": {
+    "modern": [
+      "Chrome 120+",
+      "Firefox 121+",
+      "Safari 17+",
+      "Edge 120+"
+    ],
+    "mobile": [
+      "iOS Safari 17+",
+      "Chrome Mobile 120+",
+      "Samsung Internet 21+"
+    ]
+  },
+  "mediaQueries": {
+    "mobile": "(max-width: 480px)",
+    "tablet": "(min-width: 481px) and (max-width: 768px)",
+    "desktop": "(min-width: 769px) and (max-width: 1024px)",
+    "large": "(min-width: 1025px)",
+    "mobileOnly": "(max-width: 768px)",
+    "desktopOnly": "(min-width: 769px)"
+  }
+}
